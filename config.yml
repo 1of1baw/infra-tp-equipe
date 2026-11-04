@@ -3,3 +3,4 @@ services:
   port: 9090
   log_level: info
   environement: dev
+  timeout: 30
