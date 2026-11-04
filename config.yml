@@ -4,3 +4,4 @@ services:
   log_level: info
   environement: dev
   timeout: 30
+  replicas: 2
