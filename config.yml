@@ -1,9 +1,5 @@
 services:
   name: webapp
-<<<<<<< HEAD
   port: 9090
-=======
-  port: 8000
->>>>>>> fix/port-8000
   log_level: info
   environement: dev
