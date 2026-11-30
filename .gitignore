@@ -1,0 +1,6 @@
+# Secrets et clés
+*.pem
+*.key
+.env.*
+id_rsa*
+secrets/
