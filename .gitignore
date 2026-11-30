@@ -1,6 +1,7 @@
 # Secrets et clés
 *.pem
 *.key
+config/config.yml
 .env.*
 id_rsa*
 secrets/
